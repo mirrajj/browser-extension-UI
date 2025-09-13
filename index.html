@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browser Extension</title>
+  </head>
+  <body data-light>
+    <div class="container">
+      <header class="primary-header" aria-label="primary-header" data-light>
+          <div>
+            <!-- <img src="/assets/images/logo.svg" alt="logo"> -->
+            <svg class="icon" width="180" height="36">
+              <use xlink:href="/assets/images/spriteLogo.svg#logo"></use>
+            </svg>
+          </div>
+          <div class="toggle-button | light-dark-icon" data-light>
+            <!-- <img src="/assets/images/icon-moon.svg" alt="moon icon"> -->
+            <!-- <img src="/assets/images/icon-sun.svg" alt="moon icon"> -->
+          </div>
+      </header>
+    </div>
+    <div class="container">
+      <main>
+        <section class="main-header">
+          <h1 class="text-primary-heading">Extensions List</h1>
+          <div class="control-buttons">
+            <div  tabindex="0" class="button-all">All</div>
+            <div  tabindex="0" class="button-active">Active</div>
+            <div  tabindex="0" class="button-inactive">Inactive</div>
+     
+          </div>
+        </section>
+        <section>
+          <!-- extensions List -->
+          <ul class="extension-list" role="list">
+
+          </ul>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
